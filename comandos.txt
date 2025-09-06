@@ -1,0 +1,197 @@
+    1  useradd ana
+    2  sudo useradd ana
+    3  sudo useradd monica
+    4  sudo useradd paula
+    5  sudo useradd camila
+    6  sudo useradd karol
+    7  sudo groupadd -g 3000 coordinacion
+    8  sudo groupadd -g 3001 lineaprogramacion
+    9  sudo groupadd -g 3002 lineati
+   10  sudo usermod -aG coordinacion ana
+   11  sudo usermod -aG coordinacion camila
+   12  sudo usermod -aG lineaprogramacion paula
+   13  sudo usermod -aG lineaprogramacion karol
+   14  sudo usermod -aG lineati monica
+   15  sudo mkdir -p /home/ana/anunez
+   16  sudo mkdir -p /home/camila/cmendoza
+   17  sudo mkdir -p /home/karol/ktello
+   18  sudo mkdir -p /home/monica/mchaparro
+   19  sudo mkdir -p /home/paula/psepulveda
+   20  sudo tree /home
+   21  sudo rmdir /home/ana/anunez
+   22  sudo rmdir /home/camila/cmendoza
+   23  sudo rmdir /home/paula/psepulveda
+   24  sudo rmdir /home/monica/mchaparro
+   25  sudo rmdir /home/karol/ktello
+   26  sudo tree /home
+   27  sudo rmdir /home/karol
+   28  sudo userdel ana
+   29  sudo userdel camila
+   30  sudo userdel paula
+   31  sudo userdel karol
+   32  sudo userdel monica
+   33  sudo tree /home
+   34  sudo userdel -r ana
+   35  sudo tree /home
+   36  sudo rm -rf /home/ana
+   37  sudo rm -rf /home/camila
+   38  sudo rm -rf /home/monica
+   39  sudo rm -rf /home/paula
+   40  sudo rm -rf /home/karol
+   41  sudo tree /home
+   42  clear
+   43  sudo useradd -m -d /home/anunez185/ana -s /bin/bash ana
+   44  sudo tree /home
+   45  sudo useradd -m -d /home/anunez185/camila -s /bin/bash camila
+   46  sudo useradd -m -d /home/anunez185/paula -s /bin/bash paula
+   47  sudo useradd -m -d /home/anunez185/monica -s /bin/bash monica
+   48  sudo useradd -m -d /home/anunez185/karol -s /bin/bash karol
+   49  sudo tree /home
+   50  sudo mkdir -p /home/anunez185/ana/unab
+   51  sudo mkdir -p /home/anunez185/ana/materias
+   52  sudo mkdir -p /home/anunez185/ana/personal
+   53  sudo mkdir -p /home/anunez185/camila/unab
+   54  sudo mkdir -p /home/anunez185/camila/materias
+   55  sudo mkdir -p /home/anunez185/camila/personal
+   56  sudo mkdir -p /home/anunez185/monica/unab
+   57  sudo mkdir -p /home/anunez185/monica/materias
+   58  sudo mkdir -p /home/anunez185/monica/personal
+   59  sudo mkdir -p /home/anunez185/paula/unab
+   60  sudo mkdir -p /home/anunez185/paula/materias
+   61  sudo mkdir -p /home/anunez185/paula/personal
+   62  sudo mkdir -p /home/anunez185/karol/unab
+   63  sudo mkdir -p /home/anunez185/karol/materias
+   64  sudo mkdir -p /home/anunez185/karol/personal
+   65  sudo tree /home
+   66  sudo touch /home/anunez/ana/unab/semillero.txt
+   67  sudo touch /home/anunez185/ana/unab/semillero.txt
+   68  sudo touch /home/anunez185/ana/materias/notas.txt
+   69  sudo touch /home/anunez185/ana/materias/materias.txt
+   70  sudo touch /home/anunez185/ana/personal/datos.txt
+   71  sudo touch /home/anunez185/camila/unab/semillero.txt
+   72  sudo touch /home/anunez185/camila/materias/notas.txt
+   73  sudo touch /home/anunez185/camila/materias/materias.txt
+   74  sudo touch /home/anunez185/camila/personal/datos.txt
+   75  sudo touch /home/anunez185/karol/unab/semillero.txt
+   76  sudo touch /home/anunez185/karol/materias/notas.txt
+   77  sudo touch /home/anunez185/karol/materias/materias.txt
+   78  sudo touch /home/anunez185/karol/personal/datos.txt
+   79  sudo touch /home/anunez185/monica/unab/semillero.txt
+   80  sudo touch /home/anunez185/monica/materias/notas.txt
+   81  sudo touch /home/anunez185/monica/materias/materias.txt
+   82  sudo touch /home/anunez185/monica/personal/datos.txt
+   83  sudo touch /home/anunez185/paula/unab/semillero.txt
+   84  sudo touch /home/anunez185/paula/materias/notas.txt
+   85  sudo touch /home/anunez185/paula/materias/materias.txt
+   86  sudo touch /home/anunez185/paula/personal/datos.txt
+   87  sudo tree /home
+   88  clear
+   89  sudo chown -R ana:ana /home/anunez185/ana
+   90  sudo chmod 750 /home/anunez185/ana
+   91  sudo chmod 755 /home/anunez185/ana/unab
+   92  sudo chmod 750 /home/anunez185/ana/materias
+   93  sudo chmod 700 /home/anunez185/ana/personal
+   94  sudo chmod 640 /home/anunez185/ana/unab/semillero.txt
+   95  sudo chmod 640 /home/anunez185/ana/materias/datos.txt
+   96  sudo chmod 640 /home/anunez185/ana/materias/notas.xt
+   97  sudo chmod 640 /home/anunez185/ana/materias/notas.txt
+   98  sudo chmod 640 /home/anunez185/ana/materias/materias.txt
+   99  sudo chmod 640 /home/anunez185/ana/personal/datos.txt
+  100  sudo chown -R camila:camila /home/anunez185/camila
+  101  sudo chmod 750 /home/anunez185/camila
+  102  sudo chmod 755 /home/anunez185/camila/unab
+  103  sudo chmod 750 /home/anunez185/camila/materias
+  104  sudo chmod 700 /home/anunez185/camila/personal
+  105  sudo chmod 640 /home/anunez185/camila/personal/datos.txt
+  106  sudo chmod 640 /home/anunez185/camila/unab/semillero.txt
+  107  sudo chmod 640 /home/anunez185/camila/materias/materias.txt
+  108  sudo chmod 640 /home/anunez185/camila/materias/notas.txt
+  109  sudo dnf install -y gcc make perl kernel-devel kernel-headers dkms
+  110  sudo mkdir -p /mnt/cdrom
+  111  sudo mount /dev/cdrom /mnt/cdrom
+  112  cd /mnt/cdrom
+  113  sudo ./VBoxLinuxAdditions.rn
+  114  sudo ./VBoxLinuxAdditions.run
+  115  sudo reboot
+  116  lsmod | grep vboxguest
+  117  sudo chown -R karol:karol /home/anunez185/karol
+  118  sudo chmod 750 /home/anunez185/karol
+  119  sudo chmod 755 /home/anunez185/karol/unab
+  120  sudo chmod 750 /home/anunez185/karol/materias
+  121  sudo chmod 700 /home/anunez185/karol/personal
+  122  sudo chmod 640 /home/anunez185/karol/personal/datos.txt
+  123  sudo chmod 640 /home/anunez185/karol/unab/semillero.txt
+  124  sudo chmod 640 /home/anunez185/karol/materias/notas.txt
+  125  sudo chmod 640 /home/anunez185/karol/materias/materias.txt
+  126  sudo chown -R monica:monica /home/anunez185/monica
+  127  sudo chmod 750 /home/anunez185/monica
+  128  sudo chmod 755 /home/anunez185/monica/unab
+  129  sudo chmod 750 /home/anunez185/monica/materias
+  130  sudo chmod 700 /home/anunez185/monica/personal
+  131  sudo chmod 640 /home/anunez185/monica/personal/datos.txt
+  132  sudo chmod 640 /home/anunez185/monica/unab/semillero.txt
+  133  sudo chmod 640 /home/anunez185/monica/materias/notas.txt
+  134  sudo chmod 640 /home/anunez185/monica/materias/materias.txt
+  135  sudo chown -R paula:paula /home/anunez185/paula
+  136  sudo chmod 750 /home/anunez185/paula
+  137  sudo chmod 750 /home/anunez185/paula/materias
+  138  sudo chmod 755 /home/anunez185/paula/unab
+  139  sudo chmod 700 /home/anunez185/paula/personal
+  140  sudo chmod 640 /home/anunez185/paula/personal/datos.txt
+  141  sudo chmod 640 /home/anunez185/paula/unab/semillero.txt
+  142  sudo chmod 640 /home/anunez185/paula/materias/notas.txt
+  143  sudo chmod 640 /home/anunez185/paula/materias/materias.txt
+  144  sudo mkdir -p /root/backups
+  145  sudo tar -czf /root/backups/ana_home.tar.gz -C /home/anunez185/ana
+  146  sudo tar -czf /root/backups/ana_home.tar.gz -C /home ana
+  147  sudo tar -czf /root/backups/ana_home.tar.gz -C /home/anunez185 ana
+  148  sudo tar -czf /root/backups/camila_home.tar.gz -C /home/anunez185 camila
+  149  sudo tar -czf /root/backups/paula_home.tar.gz -C /home/anunez185 paula
+  150  sudo tar -czf /root/backups/monica_home.tar.gz -C /home/anunez185 monica
+  151  sudo tar -czf /root/backups/karol_home.tar.gz -C /home/anunez185 karol
+  152  ls -lh /root/backups
+  153  sudo ls -lh /root/backups
+  154  sudo ls -l
+  155  sudo ls -lh /home/anunez185/ana
+  156  sudo ls -lh /home/anunez185/ana/unab
+  157  sudo ls -lh /home/anunez185/ana/materias
+  158  sudo ls -lh /home/anunez185/ana/personal
+  159  clear
+  160  ls -l
+  161  cd/home
+  162  cd/home pwd
+  163  pwd
+  164  cd /home
+  165  cd
+  166  mkdir /home/anunez/prueba
+  167  mkdir /home/anunez185/prueba
+  168  tree /home
+  169  echo "Holaa mundo"
+  170  touch /home/anunez185/prueba/vacio.txt
+  171  tree /home
+  172  nano /home/anunez185/prueba/notas.txt
+  173  nano /home/anunez185/prueba/vacio.txt
+  174  nano /home/anunez185/prueba/vacio.txtsudo dnf install -y nano
+  175  sudo dnf install -y nano
+  176  nano /home/anunez185/prueba/notas.txt
+  177  clear
+  178  ifconfig
+  179  history | tail -n 10
+  180  tree /home
+  181  cat /home/anunez185/prueba/archivo.txt
+  182  cat /home/anunez185/prueba/vacio.txt
+  183  head /home/anunez185/comandos.txt
+  184  head /home/anunez185/prueba/vacio.txt
+  185  more /home/anunez185/prueba/vacio.txt
+  186  tail /home/anunez185/prueba/vacio.txt
+  187  date
+  188  cal
+  189  who
+  190  sudo fdisk -l
+  191  ps -A | head
+  192  free -h
+  193  cp /home/anunez185/prueba/vacio.txt
+  194  cp /home/anunez185/prueba/vacio.txt /home/anunez185/prueba/vacio_copia.txt
+  195  mv /home/anunez185/prueba/vacio.txt /home/anunez185/prueba/renombrado.txt
+  196  tree /home
+  197  history > /home/anunez185/comandos.txt
